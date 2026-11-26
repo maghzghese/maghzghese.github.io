@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 130">
+  <!-- چشمی که پلک می‌زند و به اطراف نگاه می‌کند -->
+  <style>
+    .ball { transform-origin: 110px 65px; animation: blink 5s infinite; }
+    @keyframes blink { 0%, 42%, 50%, 100% { transform: scaleY(1); } 46% { transform: scaleY(.04); } }
+    .iris { animation: look 7s ease-in-out infinite; }
+    @keyframes look {
+      0%, 15% { transform: translate(0, 0); }
+      25%, 45% { transform: translate(-22px, 3px); }
+      55%, 75% { transform: translate(20px, -3px); }
+      85%, 100% { transform: translate(0, 0); }
+    }
+    .pupil { transform-box: fill-box; transform-origin: center; animation: dilate 7s ease-in-out infinite; }
+    @keyframes dilate { 0%, 45% { transform: scale(1); } 55%, 75% { transform: scale(1.5); } 100% { transform: scale(1); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="c"><path d="M10 65 C55 8 165 8 210 65 C165 122 55 122 10 65Z"/></clipPath>
+    <radialGradient id="ir">
+      <stop offset=".35" stop-color="#2d6b61"/>
+      <stop offset=".7" stop-color="#7fd0c0"/>
+      <stop offset="1" stop-color="#2d6b61"/>
+    </radialGradient>
+    <radialGradient id="w" cx="50%" cy="50%" r="60%">
+      <stop offset=".6" stop-color="#f3ead4"/>
+      <stop offset="1" stop-color="#bfae88"/>
+    </radialGradient>
+  </defs>
+  <g class="ball">
+    <path d="M10 65 C55 8 165 8 210 65 C165 122 55 122 10 65Z" fill="url(#w)"/>
+    <g clip-path="url(#c)">
+      <path d="M14 70 C40 66 50 80 70 76 M206 60 C182 66 176 52 156 58 M30 50 C48 56 60 48 72 56 M190 82 C176 78 168 88 150 84" stroke="#b3131b" stroke-width="1.5" fill="none" opacity=".6"/>
+      <g class="iris">
+        <circle cx="110" cy="65" r="32" fill="url(#ir)"/>
+        <circle class="pupil" cx="110" cy="65" r="13" fill="#0d0a08"/>
+        <circle cx="100" cy="55" r="6" fill="#fff" opacity=".85"/>
+      </g>
+    </g>
+    <path d="M10 65 C55 8 165 8 210 65 C165 122 55 122 10 65Z" fill="none" stroke="#0d0a08" stroke-width="5"/>
+  </g>
+</svg>

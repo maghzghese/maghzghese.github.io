@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420">
+  <!-- قصه‌ی «در ساعت سه»: در غژغژ باز و بسته می‌شود، چشم‌ها از لای در پیدا می‌شوند -->
+  <style>
+    .panel { transform-box: fill-box; transform-origin: 0% 50%; animation: creak 7s ease-in-out infinite; }
+    @keyframes creak { 0%, 35% { transform: scaleX(1); } 50% { transform: scaleX(.76); } 62% { transform: scaleX(.84); } 82%, 100% { transform: scaleX(1); } }
+    .eyes { transform-box: fill-box; transform-origin: center; animation: eyes 7s infinite; }
+    @keyframes eyes { 0%, 34% { opacity: 0; } 46% { opacity: 1; transform: scaleY(1); } 54% { transform: scaleY(.1); } 57% { transform: scaleY(1); } 76% { opacity: 1; } 84%, 100% { opacity: 0; } }
+    .k { opacity: 0; animation: knock 2.6s infinite; }
+    .k2 { animation-delay: .28s; } .k3 { animation-delay: .56s; }
+    @keyframes knock { 0% { opacity: 0; transform: translateX(10px); } 6% { opacity: 1; transform: none; } 22%, 100% { opacity: 0; } }
+    .min { transform-box: fill-box; transform-origin: 50% 100%; animation: tick 4s steps(4) infinite; }
+    @keyframes tick { from { transform: rotate(-24deg); } to { transform: rotate(0); } }
+    .halo { animation: halo 4s ease-in-out infinite alternate; }
+    @keyframes halo { to { opacity: .5; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .eyes, .k { opacity: 1; } }
+  </style>
+  <defs>
+    <radialGradient id="h" cx="50%" cy="55%" r="55%">
+      <stop offset="0" stop-color="#e08a45" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#e08a45" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse class="halo" cx="200" cy="230" rx="200" ry="190" fill="url(#h)"/>
+
+  <!-- ساعت روی دیوار -->
+  <g transform="translate(200 62)">
+    <circle r="38" fill="#2a211b" stroke="#efe4cc" stroke-width="5"/>
+    <path d="M0 -30 L0 -24 M30 0 L24 0 M0 30 L0 24 M-30 0 L-24 0" stroke="#efe4cc" stroke-width="3" stroke-linecap="round"/>
+    <path class="min" d="M0 0 L0 -22" stroke="#efe4cc" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0 0 L17 0" stroke="#e08a45" stroke-width="5" stroke-linecap="round"/>
+    <circle r="4" fill="#e08a45"/>
+  </g>
+
+  <!-- چهارچوب -->
+  <path d="M110 395 L110 130 C110 125 114 120 120 120 L280 120 C286 120 290 125 290 130 L290 395" fill="#0e0b09" stroke="#efe4cc" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- چشم‌ها -->
+  <g class="eyes">
+    <ellipse cx="250" cy="232" rx="7" ry="4" fill="#7fd0c0"/>
+    <ellipse cx="271" cy="230" rx="7" ry="4" fill="#7fd0c0"/>
+    <circle cx="251" cy="232" r="2" fill="#0e0b09"/>
+    <circle cx="272" cy="230" r="2" fill="#0e0b09"/>
+  </g>
+
+  <!-- لنگه‌ی در -->
+  <g class="panel">
+    <path d="M116 126 L236 140 L236 386 L116 392Z" fill="#3a2c22" stroke="#efe4cc" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M136 162 L216 170 L216 250 L136 248Z M136 274 L216 274 L216 360 L136 364Z" fill="none" stroke="#efe4cc" stroke-width="3" opacity=".55"/>
+    <circle cx="222" cy="268" r="8" fill="#e08a45" stroke="#efe4cc" stroke-width="3"/>
+  </g>
+
+  <!-- خط‌های ضربه -->
+  <g stroke="#e08a45" stroke-width="5" stroke-linecap="round">
+    <path class="k" d="M70 200 L92 210"/>
+    <path class="k k2" d="M62 232 L90 234"/>
+    <path class="k k3" d="M70 264 L92 256"/>
+  </g>
+
+  <path d="M60 396 L340 396" stroke="#efe4cc" stroke-width="5" stroke-linecap="round"/>
+  <path d="M236 396 L330 410" stroke="#000" stroke-width="10" opacity=".35" stroke-linecap="round"/>
+</svg>

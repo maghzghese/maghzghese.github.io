@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <!-- شمع سیاه: شعله می‌لرزد و موم می‌چکد -->
+  <style>
+    .flame { transform-box: fill-box; transform-origin: 50% 100%; animation: flick 1.6s ease-in-out infinite; }
+    @keyframes flick {
+      0%, 100% { transform: scale(1, 1) skewX(0); }
+      20% { transform: scale(.94, 1.06) skewX(-3deg); }
+      40% { transform: scale(1.03, .96) skewX(2deg); }
+      60% { transform: scale(.97, 1.1) skewX(-1deg); }
+      80% { transform: scale(1.02, .98) skewX(3deg); }
+    }
+    .glow { transform-origin: 150px 80px; animation: glow 2.4s ease-in-out infinite alternate; }
+    @keyframes glow { to { opacity: .55; transform: scale(.9); } }
+    .drop { animation: drop 6s ease-in infinite; }
+    @keyframes drop { 0%, 40% { transform: translateY(0); opacity: 1; } 95% { opacity: 1; } 100% { transform: translateY(70px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <radialGradient id="g">
+      <stop offset="0" stop-color="#e08a45" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#e08a45" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle class="glow" cx="150" cy="80" r="84" fill="url(#g)"/>
+  <g class="flame">
+    <path d="M150 38 C165 62 167 80 150 96 C133 80 135 62 150 38Z" fill="#e08a45" stroke="#efe4cc" stroke-width="4"/>
+    <path d="M150 66 C156 75 156 84 150 90 C144 84 144 75 150 66Z" fill="#efe4cc"/>
+  </g>
+  <path d="M150 96 L150 108" stroke="#efe4cc" stroke-width="4"/>
+  <path d="M112 112 C130 104 170 104 188 112 L188 240 L112 240Z" fill="#14100d" stroke="#efe4cc" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M128 112 C128 132 136 140 134 158 M170 110 C172 126 166 132 168 146" stroke="#efe4cc" stroke-width="3" stroke-linecap="round" fill="none" opacity=".5"/>
+  <path class="drop" d="M168 146 C172 146 173 154 170 158 C167 162 164 156 168 146Z" fill="#efe4cc" opacity=".8"/>
+  <ellipse cx="150" cy="248" rx="70" ry="14" fill="#3a2c22" stroke="#efe4cc" stroke-width="5"/>
+</svg>

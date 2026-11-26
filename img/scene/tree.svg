@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 0 400 620">
+  <!-- درخت چپ، با یک جغد که پلک می‌زند -->
+  <style>
+    .owl-eyes { transform-box: fill-box; transform-origin: center; animation: blink 6s infinite; }
+    @keyframes blink { 0%, 46%, 52%, 100% { transform: scaleY(1); } 49% { transform: scaleY(.1); } }
+    .owl { animation: turn 11s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 100%; }
+    @keyframes turn { 0%, 60%, 100% { transform: rotate(0); } 66%, 80% { transform: rotate(-8deg); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g fill="none" stroke="#120e0b" stroke-linecap="round">
+    <path d="M30 640 C70 470 55 360 115 270 C150 215 140 150 185 95" stroke-width="34"/>
+    <path d="M110 285 C60 250 30 215 -20 200" stroke-width="16"/>
+    <path d="M125 245 C190 225 235 175 315 160" stroke-width="14"/>
+    <path d="M160 150 C205 120 255 110 300 65" stroke-width="10"/>
+    <path d="M150 185 C115 140 95 100 60 70" stroke-width="10"/>
+    <path d="M240 180 C265 152 290 146 335 150" stroke-width="6"/>
+    <path d="M280 165 C300 190 330 200 360 196" stroke-width="5"/>
+    <path d="M270 85 C285 60 300 45 330 40" stroke-width="5"/>
+    <path d="M80 82 C70 55 75 30 60 5" stroke-width="5"/>
+    <path d="M40 205 C20 180 15 160 -10 150" stroke-width="6"/>
+    <path d="M185 95 C200 70 195 40 215 15" stroke-width="7"/>
+    <path d="M300 160 C320 140 340 120 345 95" stroke-width="4"/>
+    <path d="M65 520 C40 560 20 590 -10 610" stroke-width="12"/>
+  </g>
+  <!-- جغد -->
+  <g class="owl" transform="translate(236 141)">
+    <path d="M-13 32 C-16 10 -12 -2 -10 -8 L-12 -20 L-4 -12 C-2 -13 2 -13 4 -12 L12 -20 L10 -8 C12 -2 16 10 13 32Z" fill="#120e0b"/>
+    <g class="owl-eyes">
+      <circle cx="-5" cy="-2" r="4.2" fill="#e08a45"/>
+      <circle cx="5" cy="-2" r="4.2" fill="#e08a45"/>
+      <circle cx="-5" cy="-2" r="1.7" fill="#120e0b"/>
+      <circle cx="5" cy="-2" r="1.7" fill="#120e0b"/>
+    </g>
+  </g>
+</svg>

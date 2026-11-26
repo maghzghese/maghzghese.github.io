@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420">
+  <!-- قصه‌ی «ته چاه»: سطل تاب می‌خورد، دستی از چاه بالا می‌آید -->
+  <style>
+    .hand { animation: rise 7s ease-in-out infinite; }
+    @keyframes rise { 0%, 20% { transform: translateY(72px); } 45%, 60% { transform: translateY(0); } 63% { transform: translateY(-5px); } 85%, 100% { transform: translateY(72px); } }
+    .bucket { transform-origin: 200px 175px; animation: swing 2.8s ease-in-out infinite alternate; }
+    @keyframes swing { from { transform: rotate(-6deg); } to { transform: rotate(6deg); } }
+    .ripple { transform-box: fill-box; transform-origin: center; animation: ripple 3.6s ease-out infinite; }
+    .r2 { animation-delay: 1.8s; }
+    @keyframes ripple { from { transform: scale(.2); opacity: .7; } to { transform: scale(1); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs><clipPath id="top"><rect x="0" y="0" width="400" height="274"/></clipPath></defs>
+
+  <path d="M90 140 L90 120 L200 60 L310 120 L310 140Z" fill="#3a2c22" stroke="#efe4cc" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M120 140 L120 260 M280 140 L280 260" stroke="#efe4cc" stroke-width="8" stroke-linecap="round"/>
+  <path d="M120 175 L280 175" stroke="#efe4cc" stroke-width="5"/>
+
+  <g class="bucket">
+    <path d="M200 175 L200 238" stroke="#e08a45" stroke-width="3" stroke-dasharray="6 5"/>
+    <path d="M186 238 L214 238 L210 262 L190 262Z" fill="#e08a45" stroke="#efe4cc" stroke-width="3"/>
+  </g>
+
+  <ellipse cx="200" cy="270" rx="120" ry="28" fill="#0d0b09" stroke="#efe4cc" stroke-width="6"/>
+  <ellipse class="ripple" cx="200" cy="272" rx="90" ry="16" fill="none" stroke="#7fd0c0" stroke-width="2"/>
+  <ellipse class="ripple r2" cx="200" cy="272" rx="90" ry="16" fill="none" stroke="#7fd0c0" stroke-width="2"/>
+
+  <g clip-path="url(#top)">
+    <g class="hand">
+      <path d="M232 280 C234 250 236 236 240 226 M240 226 L236 208 M240 226 L246 206 M240 226 L254 210 M240 226 L258 220" stroke="#7fd0c0" stroke-width="6" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+
+  <path d="M80 270 L80 360 C80 380 320 380 320 360 L320 270" fill="#2a211b" stroke="#efe4cc" stroke-width="6"/>
+  <g stroke="#efe4cc" stroke-width="3" opacity=".45">
+    <path d="M80 300 C140 312 260 312 320 300 M80 332 C140 344 260 344 320 332"/>
+    <path d="M140 306 L140 336 M200 310 L200 340 M260 306 L260 336 M170 340 L170 368 M230 340 L230 368"/>
+  </g>
+</svg>

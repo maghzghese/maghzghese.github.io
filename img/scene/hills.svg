@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice">
+  <!-- تپه‌ها، خانه‌ی کج (کسی از جلوی پنجره رد می‌شود)، حصار و سنگ قبرها -->
+  <style>
+    .win { animation: win 6s infinite; }
+    @keyframes win { 0%, 40%, 44%, 48%, 100% { opacity: 1; } 42%, 46% { opacity: .35; } }
+    .ghost { animation: pass 10s ease-in-out infinite; }
+    @keyframes pass { 0%, 50% { transform: translateX(-18px); } 70%, 100% { transform: translateX(18px); } }
+    .halo { animation: halo 4s ease-in-out infinite alternate; }
+    @keyframes halo { to { opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <radialGradient id="wg">
+      <stop offset="0" stop-color="#e08a45" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#e08a45" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="w"><rect x="16" y="38" width="14" height="16"/></clipPath>
+  </defs>
+
+  <path d="M0 170 C180 120 330 140 470 130 C640 118 760 90 900 112 C1030 132 1120 120 1200 110 L1200 300 L0 300Z" fill="#241d18"/>
+
+  <g transform="translate(720 46) rotate(-3)">
+    <circle class="halo" cx="23" cy="46" r="34" fill="url(#wg)"/>
+    <path d="M0 80 L0 30 L40 -6 L82 30 L82 80Z" fill="#15110e"/>
+    <path d="M56 8 L56 -14 L66 -14 L66 17Z" fill="#15110e"/>
+    <rect class="win" x="16" y="38" width="14" height="16" fill="#e08a45"/>
+    <g clip-path="url(#w)">
+      <g class="ghost">
+        <circle cx="23" cy="45" r="3.2" fill="#15110e"/>
+        <path d="M16.5 55 C16.5 48 29.5 48 29.5 55Z" fill="#15110e"/>
+      </g>
+    </g>
+    <rect x="50" y="40" width="12" height="14" fill="#2b231d"/>
+  </g>
+
+  <g stroke="#15110e" stroke-width="4" stroke-linecap="round">
+    <path d="M300 160 L300 132 M318 158 L318 128 M336 157 L336 133 M354 155 L354 126 M372 154 L372 132 M290 144 L382 140"/>
+  </g>
+  <g fill="#15110e">
+    <path d="M200 172 L200 144 C200 130 226 130 226 144 L226 172Z"/>
+    <path d="M240 170 L240 152 C240 143 256 143 256 152 L256 170Z"/>
+    <path d="M960 158 L960 132 C960 118 986 118 986 132 L986 158Z"/>
+    <path d="M1000 160 L1006 140 L1012 160Z"/>
+  </g>
+
+  <path d="M0 210 C200 180 420 210 600 200 C800 190 980 170 1200 192 L1200 300 L0 300Z" fill="#17120f"/>
+</svg>

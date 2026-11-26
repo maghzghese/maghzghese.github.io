@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <!-- قصه‌ی «عروسک بی‌صدا»: سرش را کج می‌کند و چشم دکمه‌ای‌اش می‌چرخد -->
+  <style>
+    .body { transform-origin: 150px 262px; animation: sway 6s ease-in-out infinite; }
+    @keyframes sway { 0%, 40% { transform: rotate(0); } 55%, 75% { transform: rotate(2deg); } 100% { transform: rotate(0); } }
+    .head { transform-origin: 150px 150px; animation: tilt 6s ease-in-out infinite; }
+    @keyframes tilt { 0%, 40% { transform: rotate(0); } 52%, 76% { transform: rotate(-15deg); } 88%, 100% { transform: rotate(0); } }
+    .btn-eye { transform-box: fill-box; transform-origin: center; animation: spin 5s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .x-eye { animation: xblink 3.4s steps(1) infinite; }
+    @keyframes xblink { 0%, 88% { opacity: 1; } 90% { opacity: 0; } 94% { opacity: 1; } }
+    .stitch { animation: pulse 2s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g class="body">
+    <path d="M110 150 C100 200 96 236 104 262 L196 262 C204 236 200 200 190 150Z" fill="#7a4a2c" stroke="#efe4cc" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M112 182 L188 182" stroke="#efe4cc" stroke-width="3" stroke-dasharray="7 6"/>
+    <path d="M110 160 C84 176 76 198 80 214 M190 160 C216 176 224 198 220 214" stroke="#efe4cc" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <g class="head">
+      <circle cx="150" cy="104" r="56" fill="#e3d6b8" stroke="#efe4cc" stroke-width="5"/>
+      <path d="M96 92 C104 50 196 50 204 92 C186 74 170 82 150 70 C130 82 114 74 96 92Z" fill="#2a211b"/>
+      <g class="x-eye">
+        <circle cx="128" cy="106" r="13" fill="#14100d"/>
+        <path d="M123 101 L133 111 M133 101 L123 111" stroke="#7fd0c0" stroke-width="3"/>
+      </g>
+      <g class="btn-eye">
+        <circle cx="174" cy="106" r="13" fill="#14100d"/>
+        <circle cx="174" cy="106" r="7" fill="none" stroke="#7fd0c0" stroke-width="2.5"/>
+        <circle cx="171" cy="104" r="1.6" fill="#7fd0c0"/>
+        <circle cx="177" cy="108" r="1.6" fill="#7fd0c0"/>
+      </g>
+      <path d="M126 134 C140 142 160 142 174 134" stroke="#14100d" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path class="stitch" d="M132 131 L130 142 M142 134 L141 145 M152 135 L152 146 M162 134 L163 145 M170 131 L172 142" stroke="#b3131b" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

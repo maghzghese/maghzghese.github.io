@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <!-- ماگ ساعت سه: بخار بالا می‌رود و عقربه تیک‌تاک می‌کند -->
+  <style>
+    .s { opacity: 0; animation: steam 3.2s ease-in-out infinite; }
+    .s2 { animation-delay: 1s; } .s3 { animation-delay: 2s; }
+    @keyframes steam { 0% { opacity: 0; transform: translateY(12px); } 40% { opacity: .65; } 100% { opacity: 0; transform: translateY(-18px); } }
+    .min { transform-box: fill-box; transform-origin: 50% 100%; animation: tick 4s steps(4) infinite; }
+    @keyframes tick { from { transform: rotate(-24deg); } to { transform: rotate(0); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .s { opacity: .5; } }
+  </style>
+  <g stroke="#efe4cc" stroke-width="4" stroke-linecap="round" fill="none">
+    <path class="s" d="M120 72 C108 58 132 48 120 32"/>
+    <path class="s s2" d="M150 76 C138 60 162 50 150 30"/>
+    <path class="s s3" d="M180 72 C168 58 192 48 180 32"/>
+  </g>
+  <path d="M214 128 C254 124 256 194 210 192" stroke="#efe4cc" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M84 94 L216 94 L206 248 C204 258 96 258 94 248Z" fill="#2a211b" stroke="#efe4cc" stroke-width="6" stroke-linejoin="round"/>
+  <ellipse cx="150" cy="94" rx="66" ry="12" fill="#14100d" stroke="#efe4cc" stroke-width="5"/>
+  <g transform="translate(150 170)">
+    <circle r="36" fill="none" stroke="#7fd0c0" stroke-width="5"/>
+    <path class="min" d="M0 0 L0 -22" stroke="#7fd0c0" stroke-width="5" stroke-linecap="round"/>
+    <path d="M0 0 L18 0" stroke="#e08a45" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>
