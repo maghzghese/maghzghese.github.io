@@ -74,10 +74,15 @@
       <div><span class="eyebrow">از همین قصه، در فروشگاه</span><h3>${p.name}</h3><p>${p.desc}</p></div>
     </a>`;
 
+  // قصه‌های چندقسمتی «ادامه دارد…» و کادر «قسمت بعد» دارند
+  const after = s.after
+    ? `<div class="after reveal"><span class="eyebrow">قسمت بعد</span><p>${rich(s.after)}</p></div>`
+    : "";
   endEl.innerHTML = `
     <div class="divider" role="presentation" style="margin-bottom:60px"></div>
-    <p class="the-end">پایان.</p>
-    <p class="maybe">شاید.</p>
+    <p class="the-end">${esc(s.ending || "پایان.")}</p>
+    ${s.ending ? "" : `<p class="maybe">شاید.</p>`}
+    ${after}
     <div class="end-actions">
       <button class="btn ghost" type="button" id="copy-link">کپی لینک قصه</button>
       <a class="btn ghost" href="index.html#stories">همه‌ی قصه‌ها</a>

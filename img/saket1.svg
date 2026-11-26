@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420">
+  <!-- «ساکت» قسمت ۱: آخرین بازدید همه ۰۴:۰۷؛ ناگهان یک نفر آنلاین می‌شود -->
+  <style>
+    .halo { animation: halo 4s ease-in-out infinite alternate; }
+    @keyframes halo { to { opacity: .45; } }
+    .t { font-family: Tahoma, "Segoe UI", sans-serif; font-size: 12px; fill: #a3967f; }
+    .off { animation: off 7s infinite; }
+    .on { opacity: 0; animation: on 7s infinite; }
+    @keyframes off { 0%, 55% { opacity: 1; } 58%, 96% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes on { 0%, 55% { opacity: 0; } 58%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .dot { opacity: 0; animation: on 7s infinite, pulse 1s 4s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { to { transform: scale(1.35); } }
+    .row-hi { opacity: 0; animation: on 7s infinite; }
+    .screen { animation: glow 3s ease-in-out infinite alternate; }
+    @keyframes glow { to { opacity: .85; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <radialGradient id="h" cx="50%" cy="50%" r="55%">
+      <stop offset="0" stop-color="#7fd0c0" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#7fd0c0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse class="halo" cx="200" cy="215" rx="200" ry="200" fill="url(#h)"/>
+
+  <!-- گوشی -->
+  <rect x="112" y="30" width="176" height="360" rx="26" fill="#14100d" stroke="#efe4cc" stroke-width="6"/>
+  <rect class="screen" x="124" y="58" width="152" height="308" rx="6" fill="#1d2725"/>
+  <rect x="180" y="41" width="40" height="6" rx="3" fill="#efe4cc" opacity=".45"/>
+
+  <!-- ردیف‌های چت -->
+  <g>
+    <rect class="row-hi" x="124" y="118" width="152" height="56" fill="#7fd0c0" fill-opacity=".14"/>
+
+    <circle cx="256" cy="88" r="14" fill="#3b4744"/>
+    <rect x="168" y="78" width="70" height="7" rx="3" fill="#efe4cc" opacity=".55"/>
+    <rect x="182" y="92" width="56" height="6" rx="3" fill="#a3967f" opacity=".35"/>
+    <text class="t" x="132" y="86">۰۴:۰۷</text>
+
+    <!-- گروه خانوادگی -->
+    <circle cx="256" cy="144" r="14" fill="#3b4744"/>
+    <circle cx="251" cy="141" r="4" fill="#5d6b67"/><circle cx="261" cy="141" r="4" fill="#5d6b67"/>
+    <rect x="168" y="134" width="70" height="7" rx="3" fill="#efe4cc" opacity=".75"/>
+    <rect x="176" y="148" width="62" height="6" rx="3" fill="#a3967f" opacity=".35"/>
+    <text class="t off" x="132" y="142">۰۴:۰۷</text>
+    <text class="t on" x="132" y="142" style="fill:#7fd0c0">آنلاین</text>
+    <circle class="dot" cx="266" cy="155" r="5" fill="#4cd964" stroke="#1d2725" stroke-width="2"/>
+
+    <circle cx="256" cy="200" r="14" fill="#3b4744"/>
+    <rect x="168" y="190" width="70" height="7" rx="3" fill="#efe4cc" opacity=".55"/>
+    <rect x="190" y="204" width="48" height="6" rx="3" fill="#a3967f" opacity=".35"/>
+    <text class="t" x="132" y="198">۰۴:۰۷</text>
+
+    <circle cx="256" cy="256" r="14" fill="#3b4744"/>
+    <rect x="168" y="246" width="70" height="7" rx="3" fill="#efe4cc" opacity=".55"/>
+    <rect x="180" y="260" width="58" height="6" rx="3" fill="#a3967f" opacity=".35"/>
+    <text class="t" x="132" y="254">۰۴:۰۷</text>
+
+    <circle cx="256" cy="312" r="14" fill="#3b4744"/>
+    <rect x="168" y="302" width="70" height="7" rx="3" fill="#efe4cc" opacity=".55"/>
+    <rect x="186" y="316" width="52" height="6" rx="3" fill="#a3967f" opacity=".35"/>
+    <text class="t" x="132" y="310">۰۴:۰۷</text>
+
+    <path d="M132 116 H268 M132 172 H268 M132 228 H268 M132 284 H268" stroke="#efe4cc" stroke-width="1" opacity=".12"/>
+  </g>
+
+  <rect x="176" y="374" width="48" height="5" rx="2.5" fill="#efe4cc" opacity=".4"/>
+  <path d="M70 400 L330 400" stroke="#efe4cc" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+</svg>

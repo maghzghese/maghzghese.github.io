@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420">
+  <!-- «ساکت» قسمت ۲: از چشمی در، کسی با کاپشن قهوه‌ای؛ برمی‌گردد و صورتش… و دستگیره می‌چرخد -->
+  <style>
+    .light { animation: light 5s steps(1) infinite; }
+    @keyframes light { 0%, 8%, 14%, 100% { opacity: 1; } 10%, 12% { opacity: .15; } 86%, 92% { opacity: .1; } }
+    .back { animation: back 8s infinite; }
+    .face { opacity: 0; animation: face 8s infinite; }
+    @keyframes back { 0%, 55% { opacity: 1; } 60%, 92% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes face { 0%, 55% { opacity: 0; } 60%, 92% { opacity: 1; } 100% { opacity: 0; } }
+    .handle { transform-origin: 318px 352px; animation: turn 8s ease-in-out infinite; }
+    @keyframes turn { 0%, 62% { transform: rotate(0); } 72%, 88% { transform: rotate(-32deg); } 96%, 100% { transform: rotate(0); } }
+    .ring { animation: ring 4s ease-in-out infinite alternate; }
+    @keyframes ring { to { opacity: .6; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .face { opacity: 1; } .back { opacity: 0; } }
+  </style>
+  <defs>
+    <radialGradient id="lens" cx="50%" cy="35%" r="60%">
+      <stop offset="0" stop-color="#3a3126"/>
+      <stop offset=".7" stop-color="#1a1511"/>
+      <stop offset="1" stop-color="#050403"/>
+    </radialGradient>
+    <radialGradient id="cone" cx="50%" cy="0%" r="90%">
+      <stop offset="0" stop-color="#f6e9b8" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#f6e9b8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="h" cx="50%" cy="50%" r="55%">
+      <stop offset="0" stop-color="#e08a45" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#e08a45" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="eye"><circle cx="200" cy="190" r="128"/></clipPath>
+  </defs>
+  <ellipse class="ring" cx="200" cy="200" rx="200" ry="200" fill="url(#h)"/>
+
+  <!-- لنز چشمی -->
+  <circle cx="200" cy="190" r="128" fill="url(#lens)"/>
+  <g clip-path="url(#eye)">
+    <!-- راه‌پله‌ی خمیده (مثل لنز چشمی) -->
+    <path d="M80 300 C140 270 260 270 320 300 M70 330 C140 300 260 300 330 330 M90 270 C150 246 250 246 310 270" stroke="#efe4cc" stroke-width="2" fill="none" opacity=".18"/>
+    <path d="M300 120 C310 180 310 240 296 320" stroke="#efe4cc" stroke-width="3" fill="none" opacity=".2"/>
+    <!-- لامپ تایمری -->
+    <g class="light">
+      <path d="M200 68 L120 320 L280 320Z" fill="url(#cone)"/>
+      <circle cx="200" cy="72" r="7" fill="#f6e9b8"/>
+    </g>
+    <!-- کسی با کاپشن قهوه‌ای -->
+    <path d="M200 196 C168 196 150 214 146 246 L140 330 L260 330 L254 246 C250 214 232 196 200 196Z" fill="#6b3f24" stroke="#120e0b" stroke-width="3"/>
+    <path d="M200 200 L200 330" stroke="#120e0b" stroke-width="2" opacity=".6"/>
+    <path d="M176 200 C184 214 216 214 224 200" stroke="#4e2d19" stroke-width="5" fill="none"/>
+    <!-- پشت سر -->
+    <g class="back">
+      <circle cx="200" cy="170" r="27" fill="#14100d"/>
+    </g>
+    <!-- صورت… صورت خودم -->
+    <g class="face">
+      <ellipse cx="200" cy="170" rx="24" ry="28" fill="#d9ccb0"/>
+      <path d="M176 160 C182 140 218 140 224 160 C214 150 186 150 176 160Z" fill="#14100d"/>
+      <ellipse cx="190" cy="168" rx="4" ry="5" fill="#14100d"/>
+      <ellipse cx="210" cy="168" rx="4" ry="5" fill="#14100d"/>
+      <path d="M186 184 C194 192 206 192 216 181" stroke="#14100d" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- قاب برنجی چشمی -->
+  <circle cx="200" cy="190" r="128" fill="none" stroke="#e08a45" stroke-width="10"/>
+  <circle cx="200" cy="190" r="140" fill="none" stroke="#efe4cc" stroke-width="4"/>
+
+  <!-- دستگیره‌ی در -->
+  <circle cx="318" cy="352" r="16" fill="#3a2c22" stroke="#efe4cc" stroke-width="4"/>
+  <g class="handle">
+    <rect x="252" y="345" width="70" height="14" rx="7" fill="#e08a45" stroke="#efe4cc" stroke-width="3"/>
+  </g>
+  <circle cx="318" cy="352" r="5" fill="#efe4cc"/>
+</svg>
